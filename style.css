@@ -1,0 +1,184 @@
+* {
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+}
+#navbar {
+  display: flex;
+  height: 15vh;
+  width: 100%;
+  background-color: #cafdff;
+}
+
+#logo {
+  height: 15vh;
+  width: 80vh;
+  padding-top: 8px;
+}
+
+a {
+  color: black;
+  font-size: xx-large;
+  padding: 1vh;
+  font-weight: bolder;
+}
+#links {
+  display: flex;
+  margin-left: auto;
+  align-items: center;
+  justify-content: end;
+  list-style: none;
+}
+#main {
+  height: 85vh;
+  width: 100%;
+  background-color: #eadcff;
+}
+
+#text1 {
+  padding: 80px;
+  font-size: 5.5vh;
+  padding-left: 30px;
+  padding-top: 12%;
+}
+#button {
+  height: 8vh;
+  width: 20vh;
+  background-color: rgb(13, 194, 194);
+  font-size: large;
+  border: none;
+  color: white;
+  font-weight: 500;
+  margin-top: 4vh;
+}
+
+#pc {
+  height: 70vh;
+  width: 60vh;
+  margin-top: -60vh;
+  display: flex;
+  justify-content: right;
+  margin-left: 140vh;
+}
+
+#about {
+  height: 100vh;
+  width: 100%;
+  background-color: rgb(241, 241, 184);
+  justify-content: center;
+}
+#h1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 6vh;
+  padding-top: 5vh;
+  margin-bottom: 10vh;
+}
+#second {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#text {
+  font-size: 4vh;
+  margin-top: -120px;
+}
+
+#laptop {
+  padding-right: 3vh;
+}
+
+#discord {
+  height: 100vh;
+  width: 100%;
+  background-color: rgb(140, 247, 247);
+}
+
+#d1 {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 12vh;
+  padding-top: 8vh;
+  font-size: 5vh;
+}
+#text3 {
+  display: flex;
+}
+#h4 {
+  font-size: 4.5vh;
+}
+#contact {
+  height: 100vh;
+  background-color: rgb(221, 233, 255);
+}
+#c1 {
+  padding-top: 4vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#cmain {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 6vh;
+}
+#email label {
+  margin-left: -277px;
+  font-size: 3vh;
+  font-weight: 800;
+}
+
+#message label {
+  margin-left: -277px;
+  font-size: 3vh;
+  font-weight: 800;
+}
+
+#cmain input {
+  width: 40%;
+  height: 6vh;
+  font-size: 3vh;
+  padding-left: 2vh;
+  margin-bottom: 4vh;
+}
+
+#cmain textarea {
+  width: 85vh;
+}
+
+#cmain button {
+  width: 41%;
+  height: 7vh;
+  font-size: 4vh;
+  color: white;
+  background-color: rgb(5, 199, 208);
+  border: none;
+  margin-top: 5vh;
+}
+#footer {
+  background-color: rgb(171, 245, 255);
+  text-align: center;
+  height: 30vh;
+}
+
+#footerlogo img {
+  height: 12vh;
+  width: 40%;
+  padding-top: 4vh;
+}
+#footernav {
+  margin-top: 1vh;
+  font-weight: 800;
+}
+#footernav a {
+  color: black;
+  font-size: 3vh;
+}
+#footercopy {
+  padding-top: 3vh;
+  font-size: 2vh;
+}
